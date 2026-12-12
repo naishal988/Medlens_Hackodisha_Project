@@ -2,6 +2,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import { SupportedLanguage, SUPPORTED_LANGUAGES } from '../types/medlens';
 import { useTranslation } from '../i18n/translations';
 import { RotateCcw, FlaskConical, Globe, ChevronDown, Check } from 'lucide-react';
+import logo from '../assets/logo.png';
 
 interface HeaderProps {
   currentLanguage: SupportedLanguage;
@@ -63,23 +64,13 @@ export const Header: React.FC<HeaderProps> = ({
           onClick={showNewScan ? onNewScan : undefined}
           className={`flex items-center gap-2.5 ${showNewScan ? 'cursor-pointer hover:opacity-90' : ''}`}
         >
-          {/* Custom SVG MedLens Icon */}
+          {/* MedLens Logo */}
           <div className="relative flex items-center justify-center w-9 h-9 rounded-full bg-teal-500/10 border border-teal-400/30 shadow-[0_0_12px_rgba(45,212,191,0.25)]">
-            <svg
-              className="w-5 h-5 text-teal-300"
-              viewBox="0 0 64 64"
-              fill="none"
-              stroke="currentColor"
-            >
-              <circle cx="32" cy="32" r="20" strokeWidth="2.5" strokeOpacity="0.85" />
-              <circle cx="32" cy="32" r="10" strokeWidth="1" strokeOpacity="0.3" />
-              <path
-                d="M19 32h5.5l3-6 4.5 12 4-8 2.5 3.5 1.5-1.5H45"
-                strokeWidth="2.5"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
+            <img
+              src={logo}
+              alt="MedLens"
+              className="w-5 h-5"
+            />
             <span className="absolute top-0 right-0 flex h-2 w-2">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-teal-400"></span>
