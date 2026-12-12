@@ -1,0 +1,215 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+    color-scheme: dark;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #060913;
+    color: #F8FAFC;
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+}
+
+/* Apple visionOS-inspired Spatial Glass Utility Classes */
+.spatial-glass {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.08) 0%,
+    rgba(255, 255, 255, 0.03) 100%
+  );
+  backdrop-filter: blur(24px) saturate(160%);
+  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 1.5rem;
+  box-shadow:
+    0 20px 40px -15px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.22);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.spatial-glass-interactive:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 255, 255, 0.22);
+  box-shadow:
+    0 24px 48px -12px rgba(0, 0, 0, 0.7),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.3);
+}
+
+.spatial-well {
+  background: rgba(0, 0, 0, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 1.125rem;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.spatial-pill {
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.2);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.spatial-pill:hover {
+  background: rgba(255, 255, 255, 0.13);
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+.spatial-pill-active {
+  background: rgba(45, 212, 191, 0.18);
+  border-color: rgba(45, 212, 191, 0.45);
+  color: #5EEAD4;
+  box-shadow:
+    0 0 20px rgba(45, 212, 191, 0.2),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.25);
+}
+
+/* Frosted Glass Dropdown - crisp spatial surface for language selector */
+.frosted-glass-dropdown {
+  background: linear-gradient(
+    180deg,
+    rgba(11, 18, 32, 0.92) 0%,
+    rgba(11, 18, 32, 0.85) 100%
+  );
+  backdrop-filter: blur(32px) saturate(180%);
+  -webkit-backdrop-filter: blur(32px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow:
+    0 24px 48px -12px rgba(0, 0, 0, 0.8),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.18),
+    inset 0 -1px 0 0 rgba(255, 255, 255, 0.05);
+}
+
+.frosted-glass-dropdown::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.25), transparent);
+  pointer-events: none;
+}
+
+.spatial-btn-primary {
+  background: linear-gradient(135deg, rgba(45, 212, 191, 0.9), rgba(13, 148, 136, 0.95));
+  color: #041214;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow:
+    0 10px 28px -6px rgba(20, 184, 166, 0.5),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.45);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.spatial-btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    0 14px 34px -6px rgba(20, 184, 166, 0.65),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.55);
+}
+
+.spatial-btn-primary:active {
+  transform: translateY(1px);
+  filter: brightness(0.95);
+}
+
+/* Audio Waveform Equalizer Animation */
+@keyframes soundwave {
+  0%, 100% {
+    height: 5px;
+  }
+  50% {
+    height: 22px;
+  }
+}
+
+.wave-bar-1 {
+  animation: soundwave 1.1s ease-in-out infinite 0.1s;
+}
+.wave-bar-2 {
+  animation: soundwave 0.9s ease-in-out infinite 0.3s;
+}
+.wave-bar-3 {
+  animation: soundwave 1.2s ease-in-out infinite 0.15s;
+}
+.wave-bar-4 {
+  animation: soundwave 0.8s ease-in-out infinite 0.4s;
+}
+.wave-bar-5 {
+  animation: soundwave 1.0s ease-in-out infinite 0.25s;
+}
+
+/* Laser Sweep Animation for Scanner */
+@keyframes laserSweep {
+  0% {
+    top: 4%;
+    opacity: 0.25;
+  }
+  50% {
+    top: 92%;
+    opacity: 1;
+  }
+  100% {
+    top: 4%;
+    opacity: 0.25;
+  }
+}
+
+.animate-scan-beam {
+  animation: laserSweep 2.2s ease-in-out infinite;
+}
+
+/* Custom Minimal Dark Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Mobile 60 FPS Glass Optimization */
+@media (max-width: 768px) {
+  .spatial-glass {
+    backdrop-filter: blur(12px) saturate(140%);
+    -webkit-backdrop-filter: blur(12px) saturate(140%);
+  }
+
+  .spatial-pill {
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+
+  .frosted-glass-dropdown {
+    backdrop-filter: blur(20px) saturate(160%);
+    -webkit-backdrop-filter: blur(20px) saturate(160%);
+  }
+}

@@ -1,0 +1,22 @@
+# Node & Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python & Backend
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+*.egg-info/
+
+# Environment Variables
+.env
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
