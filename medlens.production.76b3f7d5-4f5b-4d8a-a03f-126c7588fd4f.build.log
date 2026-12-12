@@ -1,0 +1,132 @@
+2026-12-12T04:51:05.919Z	Initializing build environment...
+2026-12-12T04:51:22.283Z	Success: Finished initializing build environment
+2026-12-12T04:51:23.556Z	Cloning repository...
+2026-12-12T04:51:25.109Z	Restoring from dependencies cache
+2026-12-12T04:51:25.111Z	Restoring from build output cache
+2026-12-12T04:51:25.114Z	Detected the following tools from environment: npm@10.9.2, nodejs@24.22.1
+2026-12-12T04:51:25.393Z	Installing project dependencies: npm clean-install --progress=false
+2026-12-12T04:51:29.374Z	
+2026-12-12T04:51:29.374Z	added 135 packages, and audited 136 packages in 4s
+2026-12-12T04:51:29.374Z	
+2026-12-12T04:51:29.374Z	25 packages are looking for funding
+2026-12-12T04:51:29.375Z	  run `npm fund` for details
+2026-12-12T04:51:29.375Z	
+2026-12-12T04:51:29.375Z	found 0 vulnerabilities
+2026-12-12T04:51:29.756Z	Executing user build command: npm run build
+2026-12-12T04:51:29.962Z	
+2026-12-12T04:51:29.962Z	> medlens-frontend@1.0.0 build
+2026-12-12T04:51:29.962Z	> tsc && vite build
+2026-12-12T04:51:29.962Z	
+2026-12-12T04:51:32.043Z	vite v6.4.6 building for production...
+2026-12-12T04:51:32.301Z	transforming...
+2026-12-12T04:51:34.312Z	✓ 2152 modules transformed.
+2026-12-12T04:51:34.445Z	rendering chunks...
+2026-12-12T04:51:34.455Z	computing gzip size...
+2026-12-12T04:51:34.468Z	dist/index.html                   1.41 kB │ gzip:  0.68 kB
+2026-12-12T04:51:34.468Z	dist/assets/index-B4dmXLQD.css   37.08 kB │ gzip:  7.03 kB
+2026-12-12T04:51:34.468Z	dist/assets/index-D0DAzPT3.js   282.48 kB │ gzip: 84.11 kB
+2026-12-12T04:51:34.469Z	✓ built in 2.40s
+2026-12-12T04:51:34.556Z	Success: Build command completed
+2026-12-12T04:51:34.863Z	Executing user deploy command: npx wrangler deploy
+2026-12-12T04:51:35.627Z	npm warn exec The following package was not found and will be installed: wrangler@4.173.1
+2026-12-12T04:51:42.649Z	npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+2026-12-12T04:51:47.409Z	
+2026-12-12T04:51:47.409Z	 ⛅️ wrangler 4.173.1
+2026-12-12T04:51:47.409Z	────────────────────
+2026-12-12T04:51:47.485Z	
+2026-12-12T04:51:47.485Z	Detected Project Settings:
+2026-12-12T04:51:47.486Z	 - Worker Name: medlens
+2026-12-12T04:51:47.486Z	 - Framework: Vite
+2026-12-12T04:51:47.486Z	 - Build Command: npm run build
+2026-12-12T04:51:47.486Z	 - Output Directory: dist
+2026-12-12T04:51:47.486Z	
+2026-12-12T04:51:47.486Z	? Do you want to modify these settings?
+2026-12-12T04:51:47.486Z	🤖 Using fallback value in non-interactive context: no
+2026-12-12T04:51:47.502Z	
+2026-12-12T04:51:47.509Z	📦 Install packages:
+2026-12-12T04:51:47.509Z	 - wrangler (devDependency)
+2026-12-12T04:51:47.510Z	 - @cloudflare/vite-plugin@^1.72.1 (devDependency)
+2026-12-12T04:51:47.510Z	
+2026-12-12T04:51:47.510Z	📝 Update package.json scripts:
+2026-12-12T04:51:47.510Z	 - "deploy": "npm run build && wrangler deploy"
+2026-12-12T04:51:47.510Z	 - "preview": "npm run build && wrangler dev"
+2026-12-12T04:51:47.511Z	
+2026-12-12T04:51:47.512Z	📄 Create wrangler.jsonc:
+2026-12-12T04:51:47.512Z	  {
+2026-12-12T04:51:47.512Z	    "$schema": "node_modules/wrangler/config-schema.json",
+2026-12-12T04:51:47.512Z	    "name": "medlens",
+2026-12-12T04:51:47.512Z	    "compatibility_date": "2026-12-08",
+2026-12-12T04:51:47.512Z	    "observability": {
+2026-12-12T04:51:47.512Z	      "enabled": true
+2026-12-12T04:51:47.512Z	    },
+2026-12-12T04:51:47.513Z	    "assets": {
+2026-12-12T04:51:47.513Z	      "not_found_handling": "single-page-application"
+2026-12-12T04:51:47.515Z	    }
+2026-12-12T04:51:47.515Z	  }
+2026-12-12T04:51:47.515Z	
+2026-12-12T04:51:47.515Z	🛠️  Configuring project for Vite
+2026-12-12T04:51:47.515Z	
+2026-12-12T04:51:47.515Z	? Proceed with setup?
+2026-12-12T04:51:47.515Z	🤖 Using fallback value in non-interactive context: yes
+2026-12-12T04:51:58.911Z	├ Adding Wrangler files to the .gitignore file
+2026-12-12T04:51:58.911Z	│ updated .gitignore file
+2026-12-12T04:51:58.911Z	│
+2026-12-12T04:51:58.911Z	[build] Running: npm run build
+2026-12-12T04:51:59.032Z	[build] 
+2026-12-12T04:51:59.033Z	[build] > medlens-frontend@1.0.0 build
+2026-12-12T04:51:59.033Z	[build] > tsc && vite build
+2026-12-12T04:51:59.033Z	[build] 
+2026-12-12T04:51:59.033Z	[build] 
+2026-12-12T04:52:01.630Z	[build] vite v6.4.6 building for production...
+2026-12-12T04:52:01.631Z	[build] 
+2026-12-12T04:52:01.666Z	[build] transforming...
+2026-12-12T04:52:01.666Z	[build] 
+2026-12-12T04:52:03.459Z	[build] ✓ 2152 modules transformed.
+2026-12-12T04:52:03.459Z	[build] 
+2026-12-12T04:52:03.687Z	[build] rendering chunks...
+2026-12-12T04:52:03.688Z	[build] 
+2026-12-12T04:52:03.696Z	[build] computing gzip size...
+2026-12-12T04:52:03.696Z	[build] 
+2026-12-12T04:52:03.707Z	[build] dist/.assetsignore                0.02 kB
+2026-12-12T04:52:03.707Z	[build] 
+2026-12-12T04:52:03.708Z	[build] dist/wrangler.json                1.24 kB │ gzip:  0.62 kB
+2026-12-12T04:52:03.708Z	[build] 
+2026-12-12T04:52:03.709Z	[build] dist/index.html                   1.41 kB │ gzip:  0.68 kB
+2026-12-12T04:52:03.710Z	[build] dist/assets/index-B4dmXLQD.css   37.08 kB │ gzip:  7.03 kB
+2026-12-12T04:52:03.710Z	[build] dist/assets/index-D0DAzPT3.js   282.48 kB │ gzip: 84.11 kB
+2026-12-12T04:52:03.710Z	[build] ✓ built in 2.07s
+2026-12-12T04:52:03.710Z	[build] 
+2026-12-12T04:52:03.869Z	Using redirected Wrangler configuration.
+2026-12-12T04:52:03.869Z	 - Configuration being used: "dist/wrangler.json"
+2026-12-12T04:52:03.870Z	 - Original user's configuration: "wrangler.jsonc"
+2026-12-12T04:52:03.870Z	 - Deploy configuration file: ".wrangler/deploy/config.json"
+2026-12-12T04:52:05.587Z	🌀 Building list of assets...
+2026-12-12T04:52:05.588Z	✨ Read 10 files from the assets directory /opt/buildhome/repo/dist
+2026-12-12T04:52:05.595Z	🌀 Starting asset upload...
+2026-12-12T04:52:07.142Z	🌀 Found 6 new or modified static assets to upload. Proceeding with upload...
+2026-12-12T04:52:07.142Z	+ /manifest.json
+2026-12-12T04:52:07.143Z	+ /index.html
+2026-12-12T04:52:07.145Z	+ /icon.svg
+2026-12-12T04:52:07.145Z	+ /assets/index-B4dmXLQD.css
+2026-12-12T04:52:07.145Z	+ /favicon.svg
+2026-12-12T04:52:07.145Z	+ /assets/index-D0DAzPT3.js
+2026-12-12T04:52:08.161Z	Uploaded 2 of 6 assets
+2026-12-12T04:52:08.260Z	Uploaded 4 of 6 assets
+2026-12-12T04:52:08.757Z	Uploaded 6 of 6 assets
+2026-12-12T04:52:08.757Z	✨ Success! Uploaded 6 files (1.61 sec)
+2026-12-12T04:52:08.757Z	
+2026-12-12T04:52:08.765Z	Total Upload: 0.33 KiB / gzip: 0.24 KiB
+2026-12-12T04:52:09.332Z	
+2026-12-12T04:52:09.332Z	Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
+2026-12-12T04:52:09.333Z	
+2026-12-12T04:52:09.380Z	✘ [ERROR] A request to the Cloudflare API (/accounts/7c3d3b535ad2294794161a4d6add3218/workers/scripts/medlens/versions) failed.
+2026-12-12T04:52:09.380Z	
+2026-12-12T04:52:09.380Z	  Invalid _redirects configuration:
+2026-12-12T04:52:09.380Z	  Line 1: Infinite loop detected in this rule. This would cause a redirect to strip `.html` or `/index` and end up triggering this rule again. [code: 100324]
+2026-12-12T04:52:09.380Z	
+2026-12-12T04:52:09.381Z	  
+2026-12-12T04:52:09.381Z	  If you think this is a bug, please open an issue at: https://github.com/cloudflare/workers-sdk/issues/new/choose
+2026-12-12T04:52:09.381Z	
+2026-12-12T04:52:09.381Z	
+2026-12-12T04:52:09.392Z	🪵  Logs were written to "/opt/buildhome/.config/.wrangler/logs/wrangler-2026-12-12_04-51-47_303.log"
+2026-12-12T04:52:09.457Z	Failed: error occurred while running deploy command

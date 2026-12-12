@@ -1,7 +1,12 @@
 import { LabReportResponse, SupportedLanguage } from '../types/medlens';
 import { SAMPLE_REPORTS } from '../data/sampleReport';
 
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
+/**
+ * Default production backend URL. Can be overridden via VITE_API_BASE_URL environment variable.
+ * Trailing slash is stripped to ensure clean URL concatenation.
+ */
+const DEFAULT_API_BASE_URL = 'https://medlens-hackodisha-project.onrender.com';
+const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || DEFAULT_API_BASE_URL).replace(/\/+$/, '');
 
 /**
  * Sends multipart/form-data (file, language) to POST ${VITE_API_BASE_URL}/api/analyze
