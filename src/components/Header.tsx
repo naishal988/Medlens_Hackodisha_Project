@@ -68,7 +68,7 @@ export const Header: React.FC<HeaderProps> = ({
           <div className="relative flex items-center justify-center w-9 h-9 rounded-full bg-teal-500/10 border border-teal-400/30 shadow-[0_0_12px_rgba(45,212,191,0.25)]">
             <img
               src={logo}
-              alt="MedLens"
+              alt="MedLens Spatial Lab Decoder by Naishal Nadiya (naishal988)"
               className="w-5 h-5"
             />
             <span className="absolute top-0 right-0 flex h-2 w-2">
